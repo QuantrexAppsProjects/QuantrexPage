@@ -64,6 +64,7 @@ Each app's privacy policy has its own permanent link, which is the address to gi
 | QIsla – Block Puzzle | https://www.quantrexapps.com/privacy/qisla/ |
 | QPlanta – Plant Identifier & Care | https://www.quantrexapps.com/privacy/qplanta/ |
 | QScan - PDF Scanner | https://www.quantrexapps.com/privacy/qscan/ |
+| QSpace – Block Puzzle | https://www.quantrexapps.com/privacy/qspace/ |
 | QWally | https://www.quantrexapps.com/privacy/qwally/ |
 
 To add an app's policy:
