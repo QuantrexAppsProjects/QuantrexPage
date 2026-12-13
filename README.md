@@ -67,6 +67,7 @@ Each app's privacy policy has its own permanent link, which is the address to gi
 | QScan - PDF Scanner | https://www.quantrexapps.com/privacy/qscan/ |
 | QSpace – Block Puzzle | https://www.quantrexapps.com/privacy/qspace/ |
 | QWally | https://www.quantrexapps.com/privacy/qwally/ |
+| Water Rings / Aros de Agua | https://www.quantrexapps.com/privacy/qarosdeagua/ |
 
 To add an app's policy:
 
